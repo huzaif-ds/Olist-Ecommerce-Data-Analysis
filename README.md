@@ -23,3 +23,6 @@ customer behavior, delivery performance, and product categories.
 ## Dataset
 
 Brazilian E-commerce Public Dataset by Olist.
+## Power BI Dashboard
+
+[Download Power BI Dashboard](https://github.com/huzaif-ds/Olist-Ecommerce-Data-Analysis/releases/latest)
