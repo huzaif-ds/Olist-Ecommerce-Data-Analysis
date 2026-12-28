@@ -14,11 +14,11 @@ This project explores Brazilian e-commerce data to understand sales trends, cust
 
 ### Revenue Overview
 
-![Revenue Overview](images/revenue_overview.png)
+![Revenue Overview](revenue_overview.png)
 
 ### Customer Overview
 
-![Customer Overview](images/customer_overview.png)
+![Customer Overview](customer_overview.png)
 
 ## Key findings
 
